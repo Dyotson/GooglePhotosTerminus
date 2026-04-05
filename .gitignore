@@ -1,0 +1,14 @@
+# Secrets — never commit these
+credentials.json
+token.json
+data/
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
